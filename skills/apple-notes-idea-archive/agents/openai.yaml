@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple Notes Idea Archive"
+  short_description: "Turn Apple Notes into a dated idea archive"
+  default_prompt: "Use $apple-notes-idea-archive to export my Apple Notes, classify ideas, add date tags, and create a mobile HTML archive."

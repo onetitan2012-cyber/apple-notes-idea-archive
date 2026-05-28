@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Real Apple Notes exports can contain private data.
+notes_export*/
+real_export*/
+private_export*/
+
+# Local scratch outputs.
+tmp/
+.venv/
+

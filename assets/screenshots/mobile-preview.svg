@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Apple Notes Idea Archive mobile preview">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fffaf0"/>
+      <stop offset="100%" stop-color="#f6f3ed"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#2c2318" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="392" y="42" width="416" height="716" rx="42" fill="#171512"/>
+  <rect x="410" y="68" width="380" height="664" rx="30" fill="#f6f3ed"/>
+  <circle cx="600" cy="716" r="8" fill="#3d3a35"/>
+  <text x="450" y="120" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="16" font-weight="700" fill="#9a3412">APPLE NOTES IDEA ARCHIVE</text>
+  <text x="450" y="166" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="40" font-weight="800" fill="#24211d">创意档案馆</text>
+  <text x="450" y="198" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="20" font-weight="600" fill="#746d63">Idea Archive</text>
+  <g filter="url(#shadow)">
+    <rect x="450" y="230" width="300" height="62" rx="12" fill="#fffdf8" stroke="#e4dccf"/>
+    <text x="470" y="258" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="24" font-weight="800" fill="#24211d">12</text>
+    <text x="470" y="280" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="14" fill="#746d63">总条目</text>
+  </g>
+  <rect x="450" y="318" width="300" height="44" rx="12" fill="#fffdf8" stroke="#e4dccf"/>
+  <text x="472" y="346" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="15" fill="#a49a8d">搜索标题、分类、日期标签</text>
+  <g filter="url(#shadow)">
+    <rect x="450" y="390" width="300" height="148" rx="14" fill="#fffdf8" stroke="#e4dccf"/>
+    <rect x="470" y="410" width="72" height="22" rx="11" fill="#0f766e"/>
+    <text x="483" y="426" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" font-weight="700" fill="#fff">2025-01</text>
+    <text x="730" y="426" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="13" font-weight="700" fill="#9a3412">AI视觉/提示词</text>
+    <text x="470" y="464" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="22" font-weight="800" fill="#24211d">Personal AI Garden</text>
+    <text x="470" y="494" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="15" fill="#746d63">Make a private app where each</text>
+    <text x="470" y="518" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="15" fill="#746d63">idea grows into clusters.</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="450" y="562" width="300" height="118" rx="14" fill="#fffdf8" stroke="#e4dccf"/>
+    <rect x="470" y="582" width="72" height="22" rx="11" fill="#0f766e"/>
+    <text x="483" y="598" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" font-weight="700" fill="#fff">2025-05</text>
+    <text x="470" y="638" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="22" font-weight="800" fill="#24211d">Game Backlog Recommender</text>
+  </g>
+  <text x="600" y="780" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="16" fill="#746d63">local-first sample preview with fictional notes</text>
+</svg>
