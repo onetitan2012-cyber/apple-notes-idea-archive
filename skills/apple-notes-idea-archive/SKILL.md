@@ -25,7 +25,7 @@ Transform Apple Notes into a private creative archive. Prefer a staged workflow:
    - Use modification date only when the user explicitly wants "touched during" a period.
 
 2. **Export**
-   - Use `scripts/export_apple_notes.py` to generate a temporary AppleScript and export matching notes.
+   - Use `scripts/export_apple_notes.py` to export matching notes.
    - Expect macOS Automation/Notes permission prompts.
    - Export fields: title, folder, creation date, modification date, creative year/month/quarter/date tag, and HTML body.
 
@@ -43,10 +43,17 @@ Transform Apple Notes into a private creative archive. Prefer a staged workflow:
 
 5. **Package for Reading**
    - Generate `creative_archive_mobile.html` for phone-first reading.
+   - Also generate a dated HTML copy named `creative_archive_mobile_YYYYMMDD.html` for versioned archives.
    - Prefer internal sections and embedded summaries over direct `.md` links because local Safari can render Markdown as garbled text.
    - Add search and collapsible sections for long archives.
 
-6. **Verify**
+6. **Refresh Ongoing Archives**
+   - For recurring updates, prefer full refresh plus a change report over fragile note-level incremental sync.
+   - Use `scripts/update_archive.py` to export all notes, rebuild Markdown/HTML, and write `weekly_update_report.md`.
+   - Keep real recurring outputs under `private_export/live/` or another ignored private directory.
+   - Do not auto-publish real archives without an explicit user review step.
+
+7. **Verify**
    - Count exported notes, cleaned notes, candidate cards, and generated sections.
    - Inspect for obvious encoding problems and broken links.
 
@@ -96,6 +103,7 @@ Asset value labels:
 
 - `scripts/export_apple_notes.py`: exports Apple Notes into a directory with `metadata.tsv` and `note_*.html`.
 - `scripts/build_archive.py`: cleans exports, derives tags/snippets/classifications, and writes Markdown plus mobile HTML.
+- `scripts/update_archive.py`: refreshes a local archive and writes `weekly_update_report.md` by comparing the previous generated metadata with the latest run.
 
 Run scripts with `python3`. If sandbox restrictions block Notes access or writing outside the workspace, request escalation with a clear explanation.
 
@@ -108,4 +116,4 @@ Use a range-specific output folder:
 - `notes_export_2020_2025/`
 - `notes_export_sample/`
 
-For a combined archive, write a top-level `creative_archive_index.md` and `creative_archive_mobile.html`.
+For a combined archive, write a top-level `creative_archive_index.md`, `creative_archive_mobile.html`, and a dated HTML copy such as `creative_archive_mobile_20260627.html`.

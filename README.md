@@ -93,6 +93,20 @@ python3 scripts/build_archive.py notes_export_all --title "创意档案馆 / Ide
 
 macOS may ask for permission to let your terminal or Codex control Notes. Approve it only if you want to export your notes.
 
+## Weekly Refresh
+
+For an ongoing archive, run a full local refresh and generate a change report:
+
+```bash
+python3 scripts/update_archive.py
+```
+
+This writes real Apple Notes data into `private_export/live/`, which is ignored by Git. The refresh rebuilds the Markdown and HTML archive and creates `weekly_update_report.md` with new notes, changed notes, category changes, asset-value changes, and new high-value candidates.
+
+Each HTML build keeps `creative_archive_mobile.html` as a stable local entry and also writes a dated copy such as `creative_archive_mobile_20260627.html`.
+
+See [docs/AUTOMATION.md](docs/AUTOMATION.md).
+
 ## Privacy First
 
 Apple Notes often contains passwords, addresses, medical details, phone numbers, personal links, and private memories. This project is designed for local processing, but you are still responsible for what you publish.
@@ -119,9 +133,11 @@ apple-notes-idea-archive/
   docs/
     INSTALL.md
     PRIVACY.md
+    AUTOMATION.md
   scripts/
     export_apple_notes.py
     build_archive.py
+    update_archive.py
   skills/
     apple-notes-idea-archive/
       SKILL.md
